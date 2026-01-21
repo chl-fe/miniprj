@@ -1,0 +1,66 @@
+.musicalitem {
+    position: relative;
+    width: 300px;
+    height: 400px;
+}
+.musicalitem img {
+}
+.musicalitem .info {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    display: flex;
+    width: 300px;
+    flex-direction: column;
+    padding: 24px 32px;
+    align-items: flex-start;
+    gap: 4px;
+}
+.musicalitem .info h3 {
+    color: #f5f4f8;
+    font-size: 24px;
+    font-weight: 600;
+}
+.musicalitem .info .heart {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 44px;
+}
+.musicalitem .info .txt {
+    color: #f5f4f8;
+    font-size: 16px;
+    font-weight: 300;
+}
+.musicalitem .info .txt p {
+}
+.musicalitem .info .txt p em {
+}
+.musicalitem .info .img {
+    background: url(./images/icon_heart2.png) no-repeat;
+    cursor: pointer;
+    width: 32px;
+    height: 32px;
+}
+.musicalitem .info .img.on {
+    background: url(./images/icon_wish.png) no-repeat;
+    cursor: pointer;
+    width: 32px;
+    height: 32px;
+}
+.musicalitem span {
+    font-size: 14px;
+    width: 64px;
+    height: 24px;
+    padding: 2px 9px;
+    box-sizing: border-box;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    background: #f5f4f8;
+    box-shadow: 2px 2px 4px 0 rgba(0, 0, 0, 0.15);
+    position: absolute;
+    top: 22px;
+    right: 20px;
+}

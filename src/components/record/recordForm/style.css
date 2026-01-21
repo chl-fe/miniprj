@@ -1,0 +1,51 @@
+.addrecord {
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    gap: 64px;
+    margin: 96px 0;
+}
+.addrecord .left {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    align-items: flex-end;
+}
+.addrecord .left p {
+}
+.addrecord .left p label {
+}
+.addrecord .left p input {
+    width: 260px;
+    height: 40px;
+    border-radius: 0;
+    background: #fff;
+    border: 1px solid #b8b3c7;
+    margin-left: 16px;
+}
+.addrecord .recform {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+}
+.addrecord .rec-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 30px;
+}
+.addrecord textarea {
+    width: 400px;
+    height: 208px;
+    border: 1px solid #b8b3c7;
+    resize: none;
+}
+.addrecord button {
+    width: 70px;
+    height: 40px;
+    border-radius: 24px;
+    background: #2a2238;
+    color: #f5f4f8;
+    position: static;
+    transform: none;
+}

@@ -1,0 +1,7 @@
+.musicallist {
+    display: flex;
+    gap: 60px;
+    width: 1380px;
+    flex-wrap: wrap;
+    margin: 120px 270px 192px;
+}

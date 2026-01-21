@@ -1,0 +1,36 @@
+.main_musical .title {
+    display: flex;
+    width: 100%;
+    justify-content: flex-end;
+    align-items: flex-end;
+    gap: 477px;
+    margin-top: 192px;
+    margin-bottom: 64px;
+}
+.main_musical .title h2 {
+    font-size: 60px;
+    font-weight: 600;
+}
+.main_musical .title a {
+    display: flex;
+    width: 100px;
+    height: 40px;
+    padding-left: 8px;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    border-radius: 24px;
+    background: #2a2238;
+}
+.main_musical .title a p {
+    color: #f5f4f8;
+    font-size: 16px;
+}
+.main_musical .title a img {
+}
+.main_musical ul {
+    display: flex;
+    gap: 32px;
+}
+.main_musical ul li {
+}

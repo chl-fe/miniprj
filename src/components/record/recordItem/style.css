@@ -1,0 +1,42 @@
+.review-box {
+    width: 1250px;
+    position: relative;
+    display: flex;
+    padding: 32px 0;
+    box-sizing: border-box;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+    border-bottom: 1px solid #b8b3c7;
+    margin: 0 100px;
+}
+.review-box img {
+}
+.review-box .txt {
+    width: 1000px;
+    display: flex;
+    gap: 32px;
+}
+.review-box .info {
+    display: flex;
+    width: 260px;
+    flex-direction: column;
+    padding: 0 16px;
+    box-sizing: border-box;
+    gap: 8px;
+    border-right: 1px solid #7a748c;
+}
+
+.review-box .info p {
+    font-size: 24px;
+}
+.review-box .record {
+    font-size: 24px;
+    width: 710px;
+}
+.review-box .del {
+    position: absolute;
+    right: 10px;
+    bottom: 20px;
+    cursor: pointer;
+}
